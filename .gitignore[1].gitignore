@@ -1,0 +1,13 @@
+# Local credentials - never commit these
+secrets.h
+firmware/secrets.h
+
+# Build and editor files
+build/
+.pio/
+.vscode/
+*.o
+*.elf
+*.bin
+.DS_Store
+*.tmp
